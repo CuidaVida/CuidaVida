@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFF5F2"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingStart="28dp"
+        android:paddingEnd="28dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="24dp">
+
+        <!-- LOGO CUIDAVIDA -->
+
+        <ImageView
+            android:id="@+id/imagemLogoCadastro"
+            android:layout_width="220dp"
+            android:layout_height="110dp"
+            android:src="@drawable/logo_cuidavida"
+            android:scaleType="fitCenter"
+            android:contentDescription="Logo CuidaVida"
+            android:layout_marginBottom="8dp" />
+
+        <!-- TÍTULO -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Criar sua conta"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#34465C"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <!-- SUBTÍTULO -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vamos começar a cuidar de você!"
+            android:textSize="16sp"
+            android:textColor="#667587"
+            android:gravity="center"
+            android:layout_marginBottom="22dp" />
+
+        <!-- NOME -->
+
+        <EditText
+            android:id="@+id/campoNome"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Seu nome completo"
+            android:inputType="textPersonName"
+            android:autofillHints="name"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:textSize="16sp"
+            android:textColor="#34465C"
+            android:textColorHint="#8290A0"
+            android:background="@drawable/fundo_campo_login"
+            android:layout_marginBottom="14dp" />
+
+        <!-- E-MAIL -->
+
+        <EditText
+            android:id="@+id/campoEmailCadastro"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Seu e-mail"
+            android:inputType="textEmailAddress"
+            android:autofillHints="emailAddress"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:textSize="16sp"
+            android:textColor="#34465C"
+            android:textColorHint="#8290A0"
+            android:background="@drawable/fundo_campo_login"
+            android:layout_marginBottom="14dp" />
+
+        <!-- SENHA + OLHO -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/fundo_campo_login"
+            android:layout_marginBottom="14dp">
+
+            <EditText
+                android:id="@+id/campoSenhaCadastro"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:hint="Crie sua senha"
+                android:inputType="textPassword"
+                android:autofillHints="newPassword"
+                android:background="@android:color/transparent"
+                android:paddingStart="18dp"
+                android:paddingEnd="8dp"
+                android:textSize="16sp"
+                android:textColor="#34465C"
+                android:textColorHint="#8290A0" />
+
+            <TextView
+                android:id="@+id/botaoMostrarSenhaCadastro"
+                android:layout_width="52dp"
+                android:layout_height="match_parent"
+                android:text="◉"
+                android:textSize="20sp"
+                android:textColor="#667587"
+                android:gravity="center"
+                android:background="@android:color/transparent"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="Mostrar senha" />
+
+        </LinearLayout>
+
+        <!-- CONFIRMAR SENHA + OLHO -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/fundo_campo_login"
+            android:layout_marginBottom="22dp">
+
+            <EditText
+                android:id="@+id/campoConfirmarSenha"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:hint="Confirme sua senha"
+                android:inputType="textPassword"
+                android:autofillHints="newPassword"
+                android:background="@android:color/transparent"
+                android:paddingStart="18dp"
+                android:paddingEnd="8dp"
+                android:textSize="16sp"
+                android:textColor="#34465C"
+                android:textColorHint="#8290A0" />
+
+            <TextView
+                android:id="@+id/botaoMostrarConfirmarSenha"
+                android:layout_width="52dp"
+                android:layout_height="match_parent"
+                android:text="◉"
+                android:textSize="20sp"
+                android:textColor="#667587"
+                android:gravity="center"
+                android:background="@android:color/transparent"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="Mostrar confirmação de senha" />
+
+        </LinearLayout>
+
+        <!-- BOTÃO CADASTRAR -->
+
+        <Button
+            android:id="@+id/botaoCadastrar"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="✚   Criar minha conta"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/fundo_botao_login"
+            android:backgroundTint="@null"
+            android:layout_marginBottom="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>

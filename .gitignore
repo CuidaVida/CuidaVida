@@ -1,0 +1,25 @@
+# Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Configurações locais do computador
+local.properties
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db
+
+# Capturas e arquivos locais
+captures/
+
+# Builds nativos
+.externalNativeBuild/
+.cxx/
+
+# Logs
+*.log

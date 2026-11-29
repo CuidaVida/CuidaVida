@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">CuidaVida</string>
+    <string name="titulo">CuidaVida</string>
+    <string name="subtitulo">Cuidar de você é nossa prioridade.</string>
+    <string name="email">Seu e-mail</string>
+    <string name="senha">Sua senha</string>
+    <string name="entrar">Entrar</string>
+    <string name="crie_conta">Crie sua conta</string>
+    <string name="nome_completo">Nome completo</string>
+    <string name="confirmar_senha">Confirme sua senha</string>
+    <string name="cadastrar">Cadastrar</string>
+
+    <!-- Tela inicial -->
+    <string name="boas_vindas">Olá! Seja bem-vindo(a).</string>
+    <string name="medicamentos">Meus medicamentos</string>
+    <string name="agenda_consultas">Agenda de consultas</string>
+    <string name="informacoes_saude">Informações de saúde</string>
+    <string name="contatos_emergencia">Contatos de emergência</string>
+    <string name="botao_emergencia">EMERGÊNCIA — SAMU 192</string>
+
+</resources>
+

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "215511559382",
+    "project_id": "cuidavida-4e96c",
+    "storage_bucket": "cuidavida-4e96c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215511559382:android:871bf0c6c28c7c16c56d77",
+        "android_client_info": {
+          "package_name": "com.example.cuidavida"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVBdm1OHRM1Sin0a6I1fyNw4hol4B_LE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Cores principais do CuidaVida -->
+    <color name="cuidavida_ativo">#FF4668</color>
+    <color name="cuidavida_sos">#B42338</color>
+
+    <!-- Cores complementares -->
+    <color name="cuidavida_fundo">#FFF5F2</color>
+    <color name="cuidavida_texto">#29232B</color>
+    <color name="cuidavida_secundaria">#A83248</color>
+
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.CuidaVida"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Cor principal do aplicativo -->
+        <item name="colorPrimary">@color/cuidavida_ativo</item>
+
+        <!-- Cor secundária -->
+        <item name="colorSecondary">@color/cuidavida_sos</item>
+
+        <!-- Cor de destaque -->
+        <item name="colorTertiary">@color/cuidavida_secundaria</item>
+
+    </style>
+
+    <style name="Theme.CuidaVida"
+        parent="Base.Theme.CuidaVida" />
+
+</resources>

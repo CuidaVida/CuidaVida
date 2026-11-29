@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.CuidaVida"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/cuidavida_ativo</item>
+        <item name="colorSecondary">@color/cuidavida_sos</item>
+        <item name="colorTertiary">@color/cuidavida_secundaria</item>
+
+    </style>
+
+</resources>

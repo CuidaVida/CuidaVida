@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF5F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Cabeçalho -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/botaoVoltarPerfil"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="‹"
+                android:textSize="36sp"
+                android:textColor="#26313D"
+                android:backgroundTint="#FFF5F2"
+                android:minWidth="0dp"
+                android:padding="0dp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Meu Perfil"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#202833"
+                android:gravity="center"/>
+
+            <View
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+
+        </LinearLayout>
+
+        <!-- Avatar -->
+        <LinearLayout
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="18dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@drawable/fundo_avatar_perfil">
+
+            <Button
+                android:id="@+id/botaoFotoPerfil"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:text="📷"
+                android:textSize="38sp"
+                android:textColor="#FF647B"
+                android:backgroundTint="#FFFFFF"
+                android:minWidth="0dp"
+                android:padding="0dp"/>
+
+            <View
+                android:layout_width="170dp"
+                android:layout_height="75dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/fundo_silhueta_perfil"/>
+
+        </LinearLayout>
+
+        <!-- Nome -->
+        <TextView
+            android:id="@+id/textoNomePerfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Meu nome"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#202833"
+            android:gravity="center"/>
+
+        <!-- E-mail -->
+        <TextView
+            android:id="@+id/textoEmailPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="meu@email.com"
+            android:textSize="20sp"
+            android:textColor="#77818D"
+            android:gravity="center"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="35dp"/>
+
+        <!-- Meus dados -->
+        <LinearLayout
+            android:id="@+id/opcaoMeusDados"
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="22dp"
+            android:background="@drawable/fundo_opcao_perfil"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="55dp"
+                android:layout_height="wrap_content"
+                android:text="♙"
+                android:textSize="34sp"
+                android:textColor="#FF4568"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="20dp"
+                android:text="Meus dados"
+                android:textSize="22sp"
+                android:textColor="#293440"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="38sp"
+                android:textColor="#78838E"/>
+
+        </LinearLayout>
+
+        <!-- Segurança -->
+        <LinearLayout
+            android:id="@+id/opcaoSeguranca"
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="22dp"
+            android:background="@drawable/fundo_opcao_perfil"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="55dp"
+                android:layout_height="wrap_content"
+                android:text="♙"
+                android:textSize="30sp"
+                android:textColor="#596675"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="20dp"
+                android:text="Segurança e senha"
+                android:textSize="22sp"
+                android:textColor="#293440"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="38sp"
+                android:textColor="#78838E"/>
+
+        </LinearLayout>
+
+        <!-- Notificações -->
+        <LinearLayout
+            android:id="@+id/opcaoNotificacoes"
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="22dp"
+            android:background="@drawable/fundo_opcao_perfil"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="55dp"
+                android:layout_height="wrap_content"
+                android:text="♧"
+                android:textSize="32sp"
+                android:textColor="#596675"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="20dp"
+                android:text="Notificações"
+                android:textSize="22sp"
+                android:textColor="#293440"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="38sp"
+                android:textColor="#78838E"/>
+
+        </LinearLayout>
+
+        <!-- Acessibilidade -->
+        <LinearLayout
+            android:id="@+id/opcaoAcessibilidade"
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="22dp"
+            android:background="@drawable/fundo_opcao_perfil"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="55dp"
+                android:layout_height="wrap_content"
+                android:text="♿"
+                android:textSize="30sp"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="20dp"
+                android:text="Acessibilidade"
+                android:textSize="22sp"
+                android:textColor="#293440"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="38sp"
+                android:textColor="#78838E"/>
+
+        </LinearLayout>
+
+        <!-- Modo de uso -->
+        <LinearLayout
+            android:id="@+id/opcaoModoUso"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="22dp"
+            android:background="@drawable/fundo_opcao_perfil"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="55dp"
+                android:layout_height="wrap_content"
+                android:text="▦"
+                android:textSize="32sp"
+                android:textColor="#596675"
+                android:gravity="center"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Modo de uso"
+                    android:textSize="22sp"
+                    android:textColor="#293440"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cuidar de mim e de alguém"
+                    android:textSize="17sp"
+                    android:textColor="#78838E"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="38sp"
+                android:textColor="#78838E"/>
+
+        </LinearLayout>
+
+        <!-- Sair -->
+        <LinearLayout
+            android:id="@+id/opcaoSair"
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="22dp"
+            android:background="@drawable/fundo_opcao_perfil"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="55dp"
+                android:layout_height="wrap_content"
+                android:text="⇥"
+                android:textSize="36sp"
+                android:textColor="#FF4568"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="20dp"
+                android:text="Sair da conta"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#FF4568"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
