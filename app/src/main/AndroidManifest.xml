@@ -33,6 +33,16 @@
             android:name=".PerfilActivity"
             android:exported="false" />
 
+        <!-- Tela de Medicamentos -->
+        <activity
+            android:name=".MedicamentosActivity"
+            android:exported="false" />
+
+        <!-- Tela de Adicionar Medicamento -->
+        <activity
+            android:name=".AdicionarMedicamentoActivity"
+            android:exported="false" />
+
         <!-- Tela inicial de Boas-vindas -->
         <activity
             android:name=".BoasVindasActivity"

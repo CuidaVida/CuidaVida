@@ -49,12 +49,15 @@ public class InicioActivity extends AppCompatActivity {
         Button botaoMarcarTomado =
                 findViewById(R.id.botaoMarcarTomado);
 
-        // Medicamentos - funcionalidade ainda em construção
+        // Abre a tela de Medicamentos
         botaoMedicamentos.setOnClickListener(v -> {
 
-            Toast.makeText(this,
-                    "Área de medicamentos em desenvolvimento!",
-                    Toast.LENGTH_SHORT).show();
+        Intent intent = new Intent(
+                InicioActivity.this,
+                MedicamentosActivity.class
+        );
+
+        startActivity(intent);
         });
 
         // Botão de marcar medicamento como tomado

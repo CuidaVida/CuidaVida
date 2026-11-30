@@ -26,7 +26,7 @@
                 android:layout_height="48dp"
                 android:text="‹"
                 android:textSize="36sp"
-                android:textColor="#26313D"
+                android:textColor="#FF4568"
                 android:backgroundTint="#FFF5F2"
                 android:minWidth="0dp"
                 android:padding="0dp"/>

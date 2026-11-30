@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF5F2">
+
+    <!-- Área rolável -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Cabeçalho -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingBottom="20dp">
+
+                <Button
+                    android:id="@+id/botaoVoltarAdicionar"
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:text="‹"
+                    android:textSize="36sp"
+                    android:textColor="#FF4568"
+                    android:background="@android:color/transparent"
+                    android:minWidth="0dp"
+                    android:padding="0dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Adicionar medicamento"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:textColor="#171717"
+                    android:layout_marginStart="12dp"/>
+            </LinearLayout>
+
+            <!-- Card informativo -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#FFFFFB"
+                android:padding="18dp"
+                android:layout_marginBottom="18dp">
+
+                <TextView
+                    android:layout_width="90dp"
+                    android:layout_height="90dp"
+                    android:gravity="center"
+                    android:text="💊"
+                    android:textSize="45sp"
+                    android:background="#FFE1E5"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Novo medicamento"
+                        android:textColor="#D9365B"
+                        android:textSize="22sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Preencha as informações do medicamento para criar um novo lembrete."
+                        android:textColor="#646873"
+                        android:textSize="16sp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Formulário -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFB"
+                android:padding="18dp">
+
+                <!-- Nome do medicamento -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nome do medicamento *"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#171717"/>
+
+                <EditText
+                    android:id="@+id/campoNomeMedicamento"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="Ex.: Losartana"
+                    android:inputType="textCapWords"
+                    android:textColor="#222222"
+                    android:textColorHint="#777777"
+                    android:backgroundTint="#FF4568"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="18dp"/>
+
+                <!-- Dosagem e quantidade por dose -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- Dosagem -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="8dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Dosagem * \n"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="#171717"/>
+
+                        <EditText
+                            android:id="@+id/campoDosagem"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:hint="Ex.: 50 mg"
+                            android:inputType="text"
+                            android:textColor="#222222"
+                            android:textColorHint="#777777"
+                            android:backgroundTint="#FF4568"
+                            android:layout_marginTop="8dp"/>
+                    </LinearLayout>
+
+                    <!-- Quantidade por dose -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="8dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Quantidade por dose *"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="#171717"/>
+
+                        <EditText
+                            android:id="@+id/campoQuantidadeDose"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:hint="Ex.: 1 comprimido"
+                            android:inputType="text"
+                            android:textColor="#222222"
+                            android:textColorHint="#777777"
+                            android:backgroundTint="#FF4568"
+                            android:layout_marginTop="8dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Espaçamento -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="18dp"/>
+
+                <!-- Agendamento -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Agendamento *"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#171717"/>
+
+                <RadioGroup
+                    android:id="@+id/grupoAgendamento"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="#FFE1E5"
+                    android:padding="6dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="18dp">
+
+                    <RadioButton
+                        android:id="@+id/opcaoHorariosFixos"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:text="Horários fixos"
+                        android:textColor="#333333"
+                        android:gravity="center"
+                        android:button="@null"
+                        android:background="@drawable/seletor_agendamento"
+                        android:checked="true"/>
+
+                    <RadioButton
+                        android:id="@+id/opcaoIntervaloAutomatico"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:text="Intervalo automático"
+                        android:textColor="#333333"
+                        android:gravity="center"
+                        android:button="@null"
+                        android:background="@drawable/seletor_agendamento"/>
+                </RadioGroup>
+
+                <!-- Mensagem explicativa -->
+                <TextView
+                    android:id="@+id/textoAjudaAgendamento"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Escolha como deseja organizar os horários do medicamento."
+                    android:textSize="15sp"
+                    android:textColor="#646873"
+                    android:background="#FFE8EC"
+                    android:padding="14dp"
+                    android:layout_marginBottom="18dp"/>
+
+
+                <!-- ÁREA: HORÁRIOS FIXOS -->
+                <LinearLayout
+                    android:id="@+id/areaHorariosFixos"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Horário do medicamento *"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#171717"/>
+
+                    <Button
+                        android:id="@+id/botaoSelecionarHorarioFixo"
+                        android:layout_width="match_parent"
+                        android:layout_height="55dp"
+                        android:text="Selecionar horário"
+                        android:textSize="18sp"
+                        android:textColor="#D9365B"
+                        android:backgroundTint="#FFE1E5"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="18dp"/>
+
+                    <!-- Frequência -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Frequência *"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#222222"/>
+
+                    <Spinner
+                        android:id="@+id/campoFrequencia"
+                        android:layout_width="match_parent"
+                        android:layout_height="55dp"
+                        android:textColor="#222222"
+                        android:textColorHint="#777777"
+                        android:backgroundTint="#FF4568"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="18dp"/>
+
+                </LinearLayout>
+
+
+                <!-- ÁREA: INTERVALO AUTOMÁTICO -->
+                <LinearLayout
+                    android:id="@+id/areaIntervaloAutomatico"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <!-- Horário inicial -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="A partir de qual horário? *"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#171717"/>
+
+                    <Button
+                        android:id="@+id/botaoSelecionarHorarioInicial"
+                        android:layout_width="match_parent"
+                        android:layout_height="55dp"
+                        android:text="Selecionar horário inicial"
+                        android:textSize="18sp"
+                        android:textColor="#D9365B"
+                        android:backgroundTint="#FFE1E5"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="18dp"/>
+
+                    <!-- Intervalo entre doses -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Intervalo entre as doses *"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#222222"/>
+
+                    <Spinner
+                        android:id="@+id/campoIntervalo"
+                        android:layout_width="match_parent"
+                        android:layout_height="55dp"
+                        android:textColor="#222222"
+                        android:textColorHint="#777777"
+                        android:backgroundTint="#FF4568"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="18dp"/>
+
+                </LinearLayout>
+
+                <!-- Data de início e término -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- Data de início -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="8dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Data de início \n"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="#171717"/>
+
+                        <EditText
+                            android:id="@+id/campoDataInicio"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:hint="Selecionar data"
+                            android:inputType="date"
+                            android:textColor="#222222"
+                            android:textColorHint="#777777"
+                            android:backgroundTint="#FF4568"
+                            android:layout_marginTop="8dp"/>
+                    </LinearLayout>
+
+                    <!-- Data de término -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="8dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Data de término (opcional)"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="#171717"/>
+
+                        <EditText
+                            android:id="@+id/campoDataTermino"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:hint="Selecionar data"
+                            android:inputType="date"
+                            android:textColor="#222222"
+                            android:textColorHint="#777777"
+                            android:backgroundTint="#FF4568"
+                            android:layout_marginTop="8dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Espaçamento -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="18dp"/>
+
+                <!-- Observações -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Observações (opcional)"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#171717"/>
+
+                <EditText
+                    android:id="@+id/campoObservacoes"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:gravity="top"
+                    android:hint="Ex.: Tomar após as refeições."
+                    android:inputType="textMultiLine"
+                    android:maxLength="200"
+                    android:textColor="#222222"
+                    android:textColorHint="#777777"
+                    android:backgroundTint="#FF4568"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Botões fixos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Salvar -->
+        <Button
+            android:id="@+id/botaoSalvarMedicamento"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="✓  Salvar medicamento"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF4568"/>
+
+        <!-- Cancelar -->
+        <Button
+            android:id="@+id/botaoCancelarMedicamento"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Cancelar"
+            android:textSize="20sp"
+            android:textColor="#FF4568"
+            android:backgroundTint="#FFF5F2"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

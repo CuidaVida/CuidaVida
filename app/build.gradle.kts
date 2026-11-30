@@ -39,6 +39,8 @@ dependencies {
     implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
     // Firebase Authentication: cadastro e login
     implementation("com.google.firebase:firebase-auth")
+    // Firebase Firestore: banco de dados para armazenar os medicamentos
+    implementation("com.google.firebase:firebase-firestore")
     implementation(libs.activity.ktx)
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)

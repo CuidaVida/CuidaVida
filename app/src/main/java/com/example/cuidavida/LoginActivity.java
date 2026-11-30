@@ -44,7 +44,7 @@ public class LoginActivity extends AppCompatActivity {
                                 .getInstance()
                 );
 
-                botaoMostrarSenha.setText("🙈");
+                botaoMostrarSenha.setText("◎");
 
             } else {
 
@@ -54,7 +54,7 @@ public class LoginActivity extends AppCompatActivity {
                                 .getInstance()
                 );
 
-                botaoMostrarSenha.setText("👁");
+                botaoMostrarSenha.setText("◉");
             }
 
             // Mantém o cursor no final
