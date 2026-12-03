@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cuidavida_fundo"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- CABEÇALHO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/botaoVoltarEditarPerfil"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="‹"
+                android:textSize="36sp"
+                android:textColor="@color/cuidavida_titulo"
+                android:background="@android:color/transparent"
+                android:minWidth="0dp"
+                android:padding="0dp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Editar perfil"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="@color/cuidavida_titulo"
+                android:gravity="center"/>
+
+            <View
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+
+        </LinearLayout>
+
+        <!-- FOTO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="30dp">
+
+            <ImageView
+                android:id="@+id/imagemEditarFotoPerfil"
+                android:layout_width="145dp"
+                android:layout_height="145dp"
+                android:src="@android:drawable/ic_menu_myplaces"
+                android:scaleType="centerInside"
+                android:padding="22dp"
+                android:background="@drawable/fundo_avatar_perfil"
+                android:contentDescription="Foto atual do perfil"/>
+
+            <Button
+                android:id="@+id/botaoAlterarFoto"
+                android:layout_width="190dp"
+                android:layout_height="48dp"
+                android:text="📷  Alterar foto"
+                android:textSize="15sp"
+                android:textColor="@color/cuidavida_titulo"
+                android:backgroundTint="@color/cuidavida_rosa_claro"
+                android:layout_marginTop="14dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Escolha uma foto para seu perfil"
+                android:textSize="14sp"
+                android:textColor="@color/cuidavida_texto_secundario"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- INFORMAÇÕES -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Informações pessoais"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/cuidavida_titulo"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- NOME -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nome completo"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/cuidavida_titulo"/>
+
+        <EditText
+            android:id="@+id/campoNomeEditarPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Digite seu nome"
+            android:inputType="textCapWords"
+            android:padding="14dp"
+            android:textColor="@color/cuidavida_titulo"
+            android:textColorHint="@color/cuidavida_texto_hint"
+            android:backgroundTint="@color/cuidavida_botao"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- E-MAIL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="E-mail da conta"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/cuidavida_titulo"/>
+
+        <TextView
+            android:id="@+id/textoEmailEditarPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="14dp"
+            android:text="email@exemplo.com"
+            android:textSize="16sp"
+            android:textColor="@color/cuidavida_texto_secundario"
+            android:background="@color/cuidavida_rosa_fundo"
+            android:layout_marginTop="7dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="O e-mail é utilizado para entrar na sua conta."
+            android:textSize="13sp"
+            android:textColor="@color/cuidavida_texto_secundario"
+            android:layout_marginTop="6dp"/>
+
+        <!-- BOTÕES -->
+        <Button
+            android:id="@+id/botaoSalvarPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="✓  Salvar alterações"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/cuidavida_botao"
+            android:layout_marginTop="35dp"/>
+
+        <Button
+            android:id="@+id/botaoCancelarEditarPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Cancelar"
+            android:textSize="17sp"
+            android:textColor="@color/cuidavida_botao"
+            android:backgroundTint="@color/cuidavida_rosa_claro"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

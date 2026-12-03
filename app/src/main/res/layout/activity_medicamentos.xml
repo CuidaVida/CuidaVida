@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#FFF5F2">
+    android:background="@color/cuidavida_fundo">
 
     <!-- Conteúdo principal -->
     <ScrollView
@@ -28,17 +28,13 @@
                 android:layout_marginTop="20dp"
                 android:layout_marginBottom="25dp">
 
-                <!-- Fundo rosa original desativado:
-                android:backgroundTint="#FFE1E5"
-                -->
-
                 <Button
                     android:id="@+id/botaoVoltarMedicamentos"
                     android:layout_width="55dp"
                     android:layout_height="55dp"
                     android:text="‹"
                     android:textSize="36sp"
-                    android:textColor="#FF4568"
+                    android:textColor="@color/cuidavida_botao"
                     android:background="@android:color/transparent"
                     android:minWidth="0dp"
                     android:padding="0dp"/>
@@ -49,7 +45,7 @@
                     android:text="Medicamentos"
                     android:textSize="28sp"
                     android:textStyle="bold"
-                    android:textColor="#20212A"
+                    android:textColor="@color/cuidavida_titulo"
                     android:layout_marginStart="15dp"/>
             </LinearLayout>
 
@@ -60,7 +56,7 @@
                 android:orientation="horizontal"
                 android:gravity="center_vertical"
                 android:padding="20dp"
-                android:background="#FFFFFF"
+                android:background="@color/white"
                 android:layout_marginBottom="25dp">
 
                 <TextView
@@ -69,7 +65,7 @@
                     android:text="💊"
                     android:textSize="40sp"
                     android:gravity="center"
-                    android:background="#FFE5E9"/>
+                    android:background="@color/cuidavida_rosa_fundo"/>
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -84,14 +80,14 @@
                         android:text="Meus medicamentos"
                         android:textSize="22sp"
                         android:textStyle="bold"
-                        android:textColor="#C93655"/>
+                        android:textColor="@color/cuidavida_titulo_card"/>
 
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:text="Gerencie seus medicamentos e acompanhe os horários de cada dose."
                         android:textSize="16sp"
-                        android:textColor="#777780"
+                        android:textColor="@color/cuidavida_texto_secundario"
                         android:layout_marginTop="8dp"/>
                 </LinearLayout>
             </LinearLayout>
@@ -103,8 +99,8 @@
                 android:layout_height="60dp"
                 android:text="+  Adicionar medicamento"
                 android:textSize="18sp"
-                android:textColor="#FFFFFF"
-                android:backgroundTint="#FF4568"/>
+                android:textColor="@color/white"
+                android:backgroundTint="@color/cuidavida_botao"/>
 
             <!-- Título da lista -->
             <TextView
@@ -114,7 +110,7 @@
                 android:text="Seus medicamentos"
                 android:textSize="22sp"
                 android:textStyle="bold"
-                android:textColor="#20212A"
+                android:textColor="@color/cuidavida_titulo"
                 android:layout_marginTop="30dp"
                 android:layout_marginBottom="15dp"/>
 
@@ -125,7 +121,7 @@
                 android:layout_height="wrap_content"
                 android:text="Você ainda não cadastrou nenhum medicamento."
                 android:textSize="16sp"
-                android:textColor="#777780"
+                android:textColor="@color/cuidavida_texto_secundario"
                 android:gravity="center"
                 android:padding="25dp"/>
 
@@ -144,7 +140,7 @@
         android:layout_height="75dp"
         android:orientation="horizontal"
         android:gravity="center"
-        android:background="#FFFFFF"
+        android:background="@color/white"
         android:paddingHorizontal="4dp">
 
         <!-- Início -->
@@ -156,8 +152,8 @@
             android:text="⌂&#10;Início"
             android:textSize="12sp"
             android:gravity="center"
-            android:textColor="#888888"
-            android:backgroundTint="#FFFFFF"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
             android:minWidth="0dp"
             android:padding="2dp"/>
 
@@ -170,8 +166,8 @@
             android:text="♡&#10;Saúde"
             android:textSize="12sp"
             android:gravity="center"
-            android:textColor="#888888"
-            android:backgroundTint="#FFFFFF"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
             android:minWidth="0dp"
             android:padding="2dp"
             android:enabled="false"/>
@@ -185,8 +181,8 @@
             android:text="+"
             android:textSize="32sp"
             android:gravity="center"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#FF4568"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/cuidavida_botao"
             android:minWidth="0dp"
             android:padding="0dp"
             android:enabled="false"/>
@@ -200,8 +196,8 @@
             android:text="▤&#10;Histórico"
             android:textSize="12sp"
             android:gravity="center"
-            android:textColor="#888888"
-            android:backgroundTint="#FFFFFF"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
             android:minWidth="0dp"
             android:padding="2dp"
             android:enabled="false"/>
@@ -215,8 +211,8 @@
             android:text="♙&#10;Perfil"
             android:textSize="12sp"
             android:gravity="center"
-            android:textColor="#888888"
-            android:backgroundTint="#FFFFFF"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
             android:minWidth="0dp"
             android:padding="2dp"/>
 

@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#FFF5F2">
+    android:background="@color/cuidavida_fundo">
 
-    <!-- Conteúdo principal com rolagem -->
+    <!-- CONTEÚDO PRINCIPAL COM ROLAGEM -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -19,65 +20,106 @@
             android:orientation="vertical"
             android:padding="20dp">
 
-            <!-- Cabeçalho -->
+
+            <!-- CABEÇALHO PERSONALIZADO -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
                 android:layout_marginTop="25dp"
                 android:layout_marginBottom="25dp">
 
-                <TextView
-                    android:id="@+id/textoSaudacao"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Olá, usuário!"
-                    android:textSize="30sp"
-                    android:textStyle="bold"
-                    android:textColor="#20212A"/>
+                <!-- FOTO OU AVATAR PADRÃO -->
+                <ImageView
+                    android:id="@+id/imagemPerfilInicio"
+                    android:layout_width="68dp"
+                    android:layout_height="68dp"
+                    android:src="@drawable/ic_perfil_dados"
+                    android:background="@drawable/fundo_icone_perfil"
+                    android:padding="16dp"
+                    android:scaleType="centerInside"
+                    android:contentDescription="Foto de perfil"/>
 
-                <TextView
-                    android:layout_width="match_parent"
+                <!-- SAUDAÇÃO E DATA -->
+                <LinearLayout
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:text="Seu cuidado, todos os dias."
-                    android:textSize="17sp"
-                    android:textColor="#777780"
-                    android:layout_marginTop="5dp"/>
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="12dp">
+
+                    <TextView
+                        android:id="@+id/textoSaudacao"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Olá, usuário!"
+                        android:textSize="23sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/cuidavida_titulo"
+                        android:maxLines="1"/>
+
+                    <TextView
+                        android:id="@+id/textoDataInicio"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="qua, 02 de dez de 2026"
+                        android:textSize="12sp"
+                        android:textColor="@color/cuidavida_texto_secundario"
+                        android:layout_marginTop="5dp"
+                        android:maxLines="1"/>
+
+                </LinearLayout>
+
+                <!-- ACESSO RÁPIDO PARA PESSOAS -->
+                <ImageButton
+                    android:id="@+id/botaoAcessoPessoas"
+                    android:layout_width="54dp"
+                    android:layout_height="54dp"
+                    android:src="@drawable/ic_inicio_pessoas"
+                    android:background="@drawable/fundo_icone_perfil"
+                    android:backgroundTint="@null"
+                    android:padding="12dp"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="Adicionar ou compartilhar com pessoas"
+                    android:clickable="true"
+                    android:focusable="true"/>
+
             </LinearLayout>
-
-            <!-- Cartão próximo medicamento -->
+            
+            <!-- CARTÃO DO PRÓXIMO MEDICAMENTO -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
                 android:padding="22dp"
-                android:background="#FFFFFF"
-                android:backgroundTint="#FFFFFF"
+                android:background="@color/white"
                 android:layout_marginBottom="25dp">
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Próximo medicamento"
+                    android:text="Próximo remédio"
                     android:textSize="22sp"
                     android:textStyle="bold"
-                    android:textColor="#A83248"/>
+                    android:textColor="@color/cuidavida_secundaria"/>
 
                 <TextView
+                    android:id="@+id/textoNomeProximoRemedio"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Losartana 50 mg"
+                    android:text="Carregando..."
                     android:textSize="23sp"
                     android:textStyle="bold"
-                    android:textColor="#20212A"
+                    android:textColor="@color/cuidavida_titulo"
                     android:layout_marginTop="12dp"/>
 
                 <TextView
+                    android:id="@+id/textoHorarioProximoRemedio"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="◷  10:00"
                     android:textSize="20sp"
-                    android:textColor="#A83248"
+                    android:textColor="@color/cuidavida_secundaria"
                     android:layout_marginTop="8dp"/>
 
                 <Button
@@ -85,12 +127,36 @@
                     android:layout_width="match_parent"
                     android:layout_height="58dp"
                     android:text="Marcar como tomado"
-                    android:textColor="#FFFFFF"
-                    android:backgroundTint="#FF4568"
-                    android:layout_marginTop="20dp"/>
+                    android:textColor="@color/white"
+                    android:backgroundTint="@color/cuidavida_botao"
+                    android:layout_marginTop="20dp"
+                    android:textAllCaps="false"/>
+
+                <TextView
+                    android:id="@+id/textoSemMedicamentos"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Sem remédios cadastrados. Cadastre um remédio para acompanhar seus horários."
+                    android:textSize="17sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:visibility="gone"/>
+
+                <Button
+                    android:id="@+id/botaoCadastrarMedicamentoCard"
+                    android:layout_width="match_parent"
+                    android:layout_height="58dp"
+                    android:text="Cadastrar medicamento"
+                    android:textColor="@color/white"
+                    android:backgroundTint="@color/cuidavida_botao"
+                    android:layout_marginTop="12dp"
+                    android:textAllCaps="false"
+                    android:visibility="gone"/>
+
             </LinearLayout>
 
-            <!-- Grade de atalhos -->
+            <!-- GRADE DE ATALHOS -->
             <GridLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -99,102 +165,118 @@
                 android:layout_marginTop="24dp"
                 android:useDefaultMargins="true">
 
+                <!-- REMÉDIOS -->
                 <Button
                     android:id="@+id/botaoMedicamentos"
                     android:layout_width="0dp"
                     android:layout_height="140dp"
                     android:layout_columnWeight="1"
-                    android:text="💊&#10;Medicamentos"
+                    android:text="Remédios"
                     android:textSize="16sp"
-                    android:textColor="#FFFFFF"
+                    android:textColor="@color/white"
+                    android:drawableTop="@drawable/ic_inicio_remedios"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="12dp"
                     android:background="@drawable/fundo_atalho_ativo"
                     android:backgroundTint="@null"
                     android:gravity="center"
-                    android:singleLine="false"
-                    android:ellipsize="none"
+                    android:textAllCaps="false"
                     android:minWidth="0dp"
                     android:padding="8dp"/>
 
+                <!-- CONSULTAS -->
                 <Button
                     android:id="@+id/botaoConsultas"
                     android:layout_width="0dp"
                     android:layout_height="140dp"
                     android:layout_columnWeight="1"
-                    android:text="📅&#10;Consultas"
+                    android:text="Consultas"
                     android:textSize="16sp"
-                    android:textColor="#888888"
-                    android:background="@drawable/fundo_atalho_inativo"
+                    android:textColor="@color/white"
+                    android:drawableTop="@drawable/ic_inicio_consultas"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="12dp"
+                    android:background="@drawable/fundo_atalho_ativo"
                     android:backgroundTint="@null"
                     android:gravity="center"
-                    android:singleLine="false"
-                    android:ellipsize="none"
+                    android:textAllCaps="false"
                     android:minWidth="0dp"
-                    android:padding="8dp"
-                    android:enabled="false"/>
+                    android:padding="8dp"/>
 
+                <!-- SAÚDE -->
                 <Button
                     android:id="@+id/botaoSaude"
                     android:layout_width="0dp"
                     android:layout_height="140dp"
                     android:layout_columnWeight="1"
-                    android:text="❤️&#10;Saúde"
+                    android:text="Saúde"
                     android:textSize="16sp"
-                    android:textColor="#888888"
+                    android:textColor="@color/cuidavida_secundaria"
+                    android:drawableTop="@drawable/ic_inicio_saude"
+                    android:drawableTint="@color/cuidavida_secundaria"
+                    android:drawablePadding="12dp"
                     android:background="@drawable/fundo_atalho_inativo"
                     android:backgroundTint="@null"
                     android:gravity="center"
-                    android:singleLine="false"
-                    android:ellipsize="none"
+                    android:textAllCaps="false"
                     android:minWidth="0dp"
                     android:padding="8dp"
                     android:enabled="false"/>
 
+                <!-- CONTATOS -->
                 <Button
                     android:id="@+id/botaoContatos"
                     android:layout_width="0dp"
                     android:layout_height="140dp"
                     android:layout_columnWeight="1"
-                    android:text="📇&#10;Contatos"
+                    android:text="Contatos"
                     android:textSize="16sp"
-                    android:textColor="#888888"
-                    android:background="@drawable/fundo_atalho_inativo"
+                    android:textColor="@color/white"
+                    android:drawableTop="@drawable/ic_inicio_contatos"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="12dp"
+                    android:background="@drawable/fundo_atalho_ativo"
                     android:backgroundTint="@null"
                     android:gravity="center"
-                    android:singleLine="false"
-                    android:ellipsize="none"
+                    android:textAllCaps="false"
                     android:minWidth="0dp"
-                    android:padding="8dp"
-                    android:enabled="false"/>
+                    android:padding="8dp"/>
 
+                <!-- SOS -->
                 <Button
                     android:id="@+id/botaoEmergencia"
                     android:layout_width="0dp"
                     android:layout_height="140dp"
                     android:layout_columnWeight="1"
-                    android:text="🆘&#10;SOS"
+                    android:text="SOS"
                     android:textSize="16sp"
-                    android:textColor="#FFFFFF"
+                    android:textColor="@color/white"
+                    android:drawableTop="@drawable/ic_inicio_sos"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="12dp"
                     android:background="@drawable/fundo_atalho_sos"
                     android:backgroundTint="@null"
                     android:gravity="center"
-                    android:singleLine="false"
-                    android:ellipsize="none"
+                    android:textAllCaps="false"
                     android:minWidth="0dp"
                     android:padding="8dp"/>
 
+                <!-- PESSOAS -->
                 <Button
                     android:id="@+id/botaoPessoas"
                     android:layout_width="0dp"
                     android:layout_height="140dp"
                     android:layout_columnWeight="1"
-                    android:text="👥&#10;Pessoas"
+                    android:text="Pessoas"
                     android:textSize="16sp"
-                    android:textColor="#888888"
+                    android:textColor="@color/cuidavida_secundaria"
+                    android:drawableTop="@drawable/ic_inicio_pessoas"
+                    android:drawableTint="@color/cuidavida_secundaria"
+                    android:drawablePadding="12dp"
                     android:background="@drawable/fundo_atalho_inativo"
                     android:backgroundTint="@null"
                     android:gravity="center"
-                    android:singleLine="false"
-                    android:ellipsize="none"
+                    android:textAllCaps="false"
                     android:minWidth="0dp"
                     android:padding="8dp"
                     android:enabled="false"/>
@@ -202,18 +284,19 @@
             </GridLayout>
 
         </LinearLayout>
+
     </ScrollView>
 
-    <!-- Navegação inferior -->
+    <!-- NAVEGAÇÃO INFERIOR -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="75dp"
         android:orientation="horizontal"
         android:gravity="center"
-        android:background="#FFFFFF"
+        android:background="@color/white"
         android:paddingHorizontal="4dp">
 
-        <!-- Início -->
+        <!-- INÍCIO -->
         <Button
             android:id="@+id/botaoNavInicio"
             android:layout_width="0dp"
@@ -222,12 +305,13 @@
             android:text="⌂&#10;Início"
             android:textSize="12sp"
             android:gravity="center"
-            android:textColor="#FF4568"
-            android:backgroundTint="#FFFFFF"
+            android:textColor="@color/cuidavida_botao"
+            android:backgroundTint="@color/white"
             android:minWidth="0dp"
-            android:padding="2dp"/>
+            android:padding="2dp"
+            android:textAllCaps="false"/>
 
-        <!-- Saúde -->
+        <!-- SAÚDE -->
         <Button
             android:id="@+id/botaoNavSaude"
             android:layout_width="0dp"
@@ -236,13 +320,14 @@
             android:text="♡&#10;Saúde"
             android:textSize="12sp"
             android:gravity="center"
-            android:textColor="#888888"
-            android:backgroundTint="#FFFFFF"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
             android:minWidth="0dp"
             android:padding="2dp"
-            android:enabled="false"/>
+            android:enabled="false"
+            android:textAllCaps="false"/>
 
-        <!-- Adicionar -->
+        <!-- ADICIONAR -->
         <Button
             android:id="@+id/botaoNavAdicionar"
             android:layout_width="0dp"
@@ -251,13 +336,13 @@
             android:text="+"
             android:textSize="32sp"
             android:gravity="center"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#FF4568"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/cuidavida_botao"
             android:minWidth="0dp"
             android:padding="0dp"
             android:enabled="false"/>
 
-        <!-- Histórico -->
+        <!-- HISTÓRICO -->
         <Button
             android:id="@+id/botaoNavHistorico"
             android:layout_width="0dp"
@@ -266,13 +351,14 @@
             android:text="▤&#10;Histórico"
             android:textSize="12sp"
             android:gravity="center"
-            android:textColor="#888888"
-            android:backgroundTint="#FFFFFF"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
             android:minWidth="0dp"
             android:padding="2dp"
-            android:enabled="false"/>
+            android:enabled="false"
+            android:textAllCaps="false"/>
 
-        <!-- Perfil -->
+        <!-- PERFIL -->
         <Button
             android:id="@+id/botaoPerfil"
             android:layout_width="0dp"
@@ -281,10 +367,11 @@
             android:text="♙&#10;Perfil"
             android:textSize="12sp"
             android:gravity="center"
-            android:textColor="#888888"
-            android:backgroundTint="#FFFFFF"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
             android:minWidth="0dp"
-            android:padding="2dp"/>
+            android:padding="2dp"
+            android:textAllCaps="false"/>
 
     </LinearLayout>
 

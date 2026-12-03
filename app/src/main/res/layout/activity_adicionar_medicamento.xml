@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#FFF5F2">
+    android:background="@color/cuidavida_fundo">
 
     <!-- Área rolável -->
     <ScrollView
@@ -33,7 +33,7 @@
                     android:layout_height="55dp"
                     android:text="‹"
                     android:textSize="36sp"
-                    android:textColor="#FF4568"
+                    android:textColor="@color/cuidavida_botao"
                     android:background="@android:color/transparent"
                     android:minWidth="0dp"
                     android:padding="0dp"/>
@@ -41,10 +41,10 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Adicionar medicamento"
+                    android:text="Formulário medicamento"
                     android:textSize="25sp"
                     android:textStyle="bold"
-                    android:textColor="#171717"
+                    android:textColor="@color/cuidavida_preto"
                     android:layout_marginStart="12dp"/>
             </LinearLayout>
 
@@ -54,7 +54,7 @@
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
                 android:gravity="center_vertical"
-                android:background="#FFFFFB"
+                android:background="@color/cuidavida_branco_quente"
                 android:padding="18dp"
                 android:layout_marginBottom="18dp">
 
@@ -64,7 +64,7 @@
                     android:gravity="center"
                     android:text="💊"
                     android:textSize="45sp"
-                    android:background="#FFE1E5"/>
+                    android:background="@color/cuidavida_rosa_claro"/>
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -77,7 +77,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Novo medicamento"
-                        android:textColor="#D9365B"
+                        android:textColor="@color/cuidavida_rosa_destaque"
                         android:textSize="22sp"
                         android:textStyle="bold"/>
 
@@ -85,7 +85,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Preencha as informações do medicamento para criar um novo lembrete."
-                        android:textColor="#646873"
+                        android:textColor="@color/cuidavida_texto_apoio"
                         android:textSize="16sp"/>
                 </LinearLayout>
             </LinearLayout>
@@ -95,7 +95,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:background="#FFFFFB"
+                android:background="@color/cuidavida_branco_quente"
                 android:padding="18dp">
 
                 <!-- Nome do medicamento -->
@@ -105,7 +105,7 @@
                     android:text="Nome do medicamento *"
                     android:textSize="18sp"
                     android:textStyle="bold"
-                    android:textColor="#171717"/>
+                    android:textColor="@color/cuidavida_preto"/>
 
                 <EditText
                     android:id="@+id/campoNomeMedicamento"
@@ -113,9 +113,9 @@
                     android:layout_height="55dp"
                     android:hint="Ex.: Losartana"
                     android:inputType="textCapWords"
-                    android:textColor="#222222"
-                    android:textColorHint="#777777"
-                    android:backgroundTint="#FF4568"
+                    android:textColor="@color/cuidavida_texto_formulario"
+                    android:textColorHint="@color/cuidavida_hint"
+                    android:backgroundTint="@color/cuidavida_botao"
                     android:layout_marginTop="8dp"
                     android:layout_marginBottom="18dp"/>
 
@@ -139,7 +139,7 @@
                             android:text="Dosagem * \n"
                             android:textSize="18sp"
                             android:textStyle="bold"
-                            android:textColor="#171717"/>
+                            android:textColor="@color/cuidavida_preto"/>
 
                         <EditText
                             android:id="@+id/campoDosagem"
@@ -147,9 +147,9 @@
                             android:layout_height="55dp"
                             android:hint="Ex.: 50 mg"
                             android:inputType="text"
-                            android:textColor="#222222"
-                            android:textColorHint="#777777"
-                            android:backgroundTint="#FF4568"
+                            android:textColor="@color/cuidavida_texto_formulario"
+                            android:textColorHint="@color/cuidavida_hint"
+                            android:backgroundTint="@color/cuidavida_botao"
                             android:layout_marginTop="8dp"/>
                     </LinearLayout>
 
@@ -167,7 +167,7 @@
                             android:text="Quantidade por dose *"
                             android:textSize="18sp"
                             android:textStyle="bold"
-                            android:textColor="#171717"/>
+                            android:textColor="@color/cuidavida_preto"/>
 
                         <EditText
                             android:id="@+id/campoQuantidadeDose"
@@ -175,9 +175,9 @@
                             android:layout_height="55dp"
                             android:hint="Ex.: 1 comprimido"
                             android:inputType="text"
-                            android:textColor="#222222"
-                            android:textColorHint="#777777"
-                            android:backgroundTint="#FF4568"
+                            android:textColor="@color/cuidavida_texto_formulario"
+                            android:textColorHint="@color/cuidavida_hint"
+                            android:backgroundTint="@color/cuidavida_botao"
                             android:layout_marginTop="8dp"/>
                     </LinearLayout>
 
@@ -195,14 +195,14 @@
                     android:text="Agendamento *"
                     android:textSize="18sp"
                     android:textStyle="bold"
-                    android:textColor="#171717"/>
+                    android:textColor="@color/cuidavida_preto"/>
 
                 <RadioGroup
                     android:id="@+id/grupoAgendamento"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
-                    android:background="#FFE1E5"
+                    android:background="@color/cuidavida_rosa_claro"
                     android:padding="6dp"
                     android:layout_marginTop="8dp"
                     android:layout_marginBottom="18dp">
@@ -213,7 +213,7 @@
                         android:layout_height="50dp"
                         android:layout_weight="1"
                         android:text="Horários fixos"
-                        android:textColor="#333333"
+                        android:textColor="@color/cuidavida_radio_texto"
                         android:gravity="center"
                         android:button="@null"
                         android:background="@drawable/seletor_agendamento"
@@ -225,7 +225,7 @@
                         android:layout_height="50dp"
                         android:layout_weight="1"
                         android:text="Intervalo automático"
-                        android:textColor="#333333"
+                        android:textColor="@color/cuidavida_radio_texto"
                         android:gravity="center"
                         android:button="@null"
                         android:background="@drawable/seletor_agendamento"/>
@@ -238,11 +238,10 @@
                     android:layout_height="wrap_content"
                     android:text="Escolha como deseja organizar os horários do medicamento."
                     android:textSize="15sp"
-                    android:textColor="#646873"
-                    android:background="#FFE8EC"
+                    android:textColor="@color/cuidavida_texto_apoio"
+                    android:background="@color/cuidavida_rosa_apoio"
                     android:padding="14dp"
                     android:layout_marginBottom="18dp"/>
-
 
                 <!-- ÁREA: HORÁRIOS FIXOS -->
                 <LinearLayout
@@ -257,7 +256,7 @@
                         android:text="Horário do medicamento *"
                         android:textSize="18sp"
                         android:textStyle="bold"
-                        android:textColor="#171717"/>
+                        android:textColor="@color/cuidavida_preto"/>
 
                     <Button
                         android:id="@+id/botaoSelecionarHorarioFixo"
@@ -265,8 +264,8 @@
                         android:layout_height="55dp"
                         android:text="Selecionar horário"
                         android:textSize="18sp"
-                        android:textColor="#D9365B"
-                        android:backgroundTint="#FFE1E5"
+                        android:textColor="@color/cuidavida_rosa_destaque"
+                        android:backgroundTint="@color/cuidavida_rosa_claro"
                         android:layout_marginTop="8dp"
                         android:layout_marginBottom="18dp"/>
 
@@ -277,20 +276,19 @@
                         android:text="Frequência *"
                         android:textSize="18sp"
                         android:textStyle="bold"
-                        android:textColor="#222222"/>
+                        android:textColor="@color/cuidavida_texto_formulario"/>
 
                     <Spinner
                         android:id="@+id/campoFrequencia"
                         android:layout_width="match_parent"
                         android:layout_height="55dp"
-                        android:textColor="#222222"
-                        android:textColorHint="#777777"
-                        android:backgroundTint="#FF4568"
+                        android:textColor="@color/cuidavida_texto_formulario"
+                        android:textColorHint="@color/cuidavida_hint"
+                        android:backgroundTint="@color/cuidavida_botao"
                         android:layout_marginTop="8dp"
                         android:layout_marginBottom="18dp"/>
 
                 </LinearLayout>
-
 
                 <!-- ÁREA: INTERVALO AUTOMÁTICO -->
                 <LinearLayout
@@ -307,7 +305,7 @@
                         android:text="A partir de qual horário? *"
                         android:textSize="18sp"
                         android:textStyle="bold"
-                        android:textColor="#171717"/>
+                        android:textColor="@color/cuidavida_preto"/>
 
                     <Button
                         android:id="@+id/botaoSelecionarHorarioInicial"
@@ -315,8 +313,8 @@
                         android:layout_height="55dp"
                         android:text="Selecionar horário inicial"
                         android:textSize="18sp"
-                        android:textColor="#D9365B"
-                        android:backgroundTint="#FFE1E5"
+                        android:textColor="@color/cuidavida_rosa_destaque"
+                        android:backgroundTint="@color/cuidavida_rosa_claro"
                         android:layout_marginTop="8dp"
                         android:layout_marginBottom="18dp"/>
 
@@ -327,15 +325,15 @@
                         android:text="Intervalo entre as doses *"
                         android:textSize="18sp"
                         android:textStyle="bold"
-                        android:textColor="#222222"/>
+                        android:textColor="@color/cuidavida_texto_formulario"/>
 
                     <Spinner
                         android:id="@+id/campoIntervalo"
                         android:layout_width="match_parent"
                         android:layout_height="55dp"
-                        android:textColor="#222222"
-                        android:textColorHint="#777777"
-                        android:backgroundTint="#FF4568"
+                        android:textColor="@color/cuidavida_texto_formulario"
+                        android:textColorHint="@color/cuidavida_hint"
+                        android:backgroundTint="@color/cuidavida_botao"
                         android:layout_marginTop="8dp"
                         android:layout_marginBottom="18dp"/>
 
@@ -361,7 +359,7 @@
                             android:text="Data de início \n"
                             android:textSize="18sp"
                             android:textStyle="bold"
-                            android:textColor="#171717"/>
+                            android:textColor="@color/cuidavida_preto"/>
 
                         <EditText
                             android:id="@+id/campoDataInicio"
@@ -369,10 +367,13 @@
                             android:layout_height="55dp"
                             android:hint="Selecionar data"
                             android:inputType="date"
-                            android:textColor="#222222"
-                            android:textColorHint="#777777"
-                            android:backgroundTint="#FF4568"
-                            android:layout_marginTop="8dp"/>
+                            android:textColor="@color/cuidavida_texto_formulario"
+                            android:textColorHint="@color/cuidavida_hint"
+                            android:backgroundTint="@color/cuidavida_botao"
+                            android:layout_marginTop="8dp"
+                            android:focusable="false"
+                            android:clickable="true"
+                            android:cursorVisible="false"/>
                     </LinearLayout>
 
                     <!-- Data de término -->
@@ -389,7 +390,7 @@
                             android:text="Data de término (opcional)"
                             android:textSize="18sp"
                             android:textStyle="bold"
-                            android:textColor="#171717"/>
+                            android:textColor="@color/cuidavida_preto"/>
 
                         <EditText
                             android:id="@+id/campoDataTermino"
@@ -397,10 +398,13 @@
                             android:layout_height="55dp"
                             android:hint="Selecionar data"
                             android:inputType="date"
-                            android:textColor="#222222"
-                            android:textColorHint="#777777"
-                            android:backgroundTint="#FF4568"
-                            android:layout_marginTop="8dp"/>
+                            android:textColor="@color/cuidavida_texto_formulario"
+                            android:textColorHint="@color/cuidavida_hint"
+                            android:backgroundTint="@color/cuidavida_botao"
+                            android:layout_marginTop="8dp"
+                            android:focusable="false"
+                            android:clickable="true"
+                            android:cursorVisible="false"/>
                     </LinearLayout>
 
                 </LinearLayout>
@@ -409,15 +413,48 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="18dp"/>
-
-                <!-- Observações -->
+                <!-- Finalidade do medicamento -->
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Observações (opcional)"
+                    android:text="Finalidade (opcional)"
                     android:textSize="18sp"
                     android:textStyle="bold"
-                    android:textColor="#171717"/>
+                    android:textColor="@color/cuidavida_preto"/>
+
+                <EditText
+                    android:id="@+id/campoFinalidade"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="Ex.: Controle da pressão arterial"
+                    android:inputType="textCapSentences"
+                    android:textColor="@color/cuidavida_texto_formulario"
+                    android:textColorHint="@color/cuidavida_hint"
+                    android:backgroundTint="@color/cuidavida_botao"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="18dp"/>
+
+                <!-- Profissional que prescreveu -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Prescrito por (opcional)"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_preto"/>
+
+                <EditText
+                    android:id="@+id/campoPrescritoPor"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="Nome do profissional de saúde"
+                    android:inputType="textCapWords"
+                    android:textColor="@color/cuidavida_texto_formulario"
+                    android:textColorHint="@color/cuidavida_hint"
+                    android:backgroundTint="@color/cuidavida_botao"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="18dp"/>
+
 
                 <EditText
                     android:id="@+id/campoObservacoes"
@@ -427,9 +464,9 @@
                     android:hint="Ex.: Tomar após as refeições."
                     android:inputType="textMultiLine"
                     android:maxLength="200"
-                    android:textColor="#222222"
-                    android:textColorHint="#777777"
-                    android:backgroundTint="#FF4568"
+                    android:textColor="@color/cuidavida_texto_formulario"
+                    android:textColorHint="@color/cuidavida_hint"
+                    android:backgroundTint="@color/cuidavida_botao"
                     android:layout_marginTop="8dp"/>
 
             </LinearLayout>
@@ -451,8 +488,8 @@
             android:layout_height="65dp"
             android:text="✓  Salvar medicamento"
             android:textSize="20sp"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#FF4568"/>
+            android:textColor="@color/white"
+            android:backgroundTint="@color/cuidavida_botao"/>
 
         <!-- Cancelar -->
         <Button
@@ -461,8 +498,8 @@
             android:layout_height="60dp"
             android:text="Cancelar"
             android:textSize="20sp"
-            android:textColor="#FF4568"
-            android:backgroundTint="#FFF5F2"
+            android:textColor="@color/cuidavida_botao"
+            android:backgroundTint="@color/cuidavida_fundo"
             android:layout_marginTop="10dp"/>
 
     </LinearLayout>

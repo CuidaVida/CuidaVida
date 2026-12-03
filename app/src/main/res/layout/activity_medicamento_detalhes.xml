@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cuidavida_fundo"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- CABEÇALHO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="18dp">
+
+            <Button
+                android:id="@+id/botaoVoltarDetalhes"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="‹"
+                android:textSize="36sp"
+                android:textColor="@color/cuidavida_botao"
+                android:backgroundTint="@color/cuidavida_rosa_claro"
+                android:minWidth="0dp"
+                android:padding="0dp"/>
+
+            <TextView
+                android:id="@+id/tituloDetalhes"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Medicamento"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/cuidavida_titulo"
+                android:layout_marginStart="12dp"/>
+
+            <Button
+                android:id="@+id/botaoEditarMedicamento"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="✎"
+                android:textSize="25sp"
+                android:textColor="@color/cuidavida_botao"
+                android:backgroundTint="@color/cuidavida_rosa_claro"
+                android:minWidth="0dp"
+                android:padding="0dp"/>
+
+            <Button
+                android:id="@+id/botaoExcluirMedicamento"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="♜"
+                android:textSize="22sp"
+                android:textColor="@color/cuidavida_botao"
+                android:backgroundTint="@color/cuidavida_rosa_claro"
+                android:minWidth="0dp"
+                android:padding="0dp"
+                android:layout_marginStart="6dp"/>
+
+        </LinearLayout>
+
+        <!-- CARTÃO PRINCIPAL -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:background="@color/cuidavida_branco_puro">
+
+            <TextView
+                android:layout_width="95dp"
+                android:layout_height="95dp"
+                android:text="💊"
+                android:textSize="48sp"
+                android:gravity="center"
+                android:background="@color/cuidavida_rosa_fundo"/>
+
+            <View
+                android:layout_width="2dp"
+                android:layout_height="110dp"
+                android:background="@color/cuidavida_rosa_borda"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/textoNomeDetalhes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nome do medicamento"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_titulo"/>
+
+                <TextView
+                    android:id="@+id/textoDuracaoResumo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Uso contínuo"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_titulo_card"
+                    android:background="@color/cuidavida_rosa_fundo"
+                    android:padding="8dp"
+                    android:layout_marginTop="7dp"/>
+
+                <TextView
+                    android:id="@+id/textoDosagemDetalhes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Dosagem"
+                    android:textSize="16sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_marginTop="7dp"/>
+
+                <TextView
+                    android:id="@+id/textoQuantidadeDetalhes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Quantidade por dose"
+                    android:textSize="15sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_marginTop="3dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- FINALIDADE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:background="@color/cuidavida_branco_puro"
+            android:layout_marginTop="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="♡"
+                android:textSize="32sp"
+                android:textColor="@color/cuidavida_botao"
+                android:layout_marginEnd="14dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Finalidade"
+                android:textSize="16sp"
+                android:textColor="@color/cuidavida_texto_secundario"/>
+
+            <EditText
+                android:id="@+id/campoFinalidadeDetalhes"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Não informada"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="@color/cuidavida_titulo"
+                android:textColorHint="@color/cuidavida_texto_hint"
+                android:background="@android:color/transparent"
+                android:padding="5dp"
+                android:focusable="false"
+                android:cursorVisible="false"
+                android:clickable="false"/>
+
+        </LinearLayout>
+
+        <!-- TÍTULO POSOLOGIA -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="▣"
+                android:textSize="27sp"
+                android:textColor="@color/cuidavida_botao"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  Posologia"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/cuidavida_titulo"/>
+
+        </LinearLayout>
+
+        <!-- RESUMO DA POSOLOGIA -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="@color/cuidavida_branco_puro">
+
+            <!-- DOSE -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:text="💊"
+                    android:textSize="25sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:text="Dose"
+                    android:textSize="14sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/textoDosePosologia"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1 comprimido"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:textColor="@color/cuidavida_titulo"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="85dp"
+                android:background="@color/cuidavida_rosa_borda"/>
+
+            <!-- FREQUÊNCIA -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="3dp">
+
+                <TextView
+                    android:text="◷"
+                    android:textSize="27sp"
+                    android:textColor="@color/cuidavida_botao"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:text="Frequência"
+                    android:textSize="14sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/textoFrequenciaDetalhes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Diariamente"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:textColor="@color/cuidavida_titulo"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="85dp"
+                android:background="@color/cuidavida_rosa_borda"/>
+
+            <!-- INÍCIO -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="3dp">
+
+                <TextView
+                    android:text="▣"
+                    android:textSize="25sp"
+                    android:textColor="@color/cuidavida_botao"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:text="Início"
+                    android:textSize="14sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <EditText
+                    android:id="@+id/campoDataInicioDetalhes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Não informada"
+                    android:textSize="13sp"
+                    android:gravity="center"
+                    android:textColor="@color/cuidavida_titulo"
+                    android:background="@android:color/transparent"
+                    android:padding="2dp"
+                    android:focusable="false"
+                    android:cursorVisible="false"
+                    android:clickable="false"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="85dp"
+                android:background="@color/cuidavida_rosa_borda"/>
+
+            <!-- DURAÇÃO -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="3dp">
+
+                <TextView
+                    android:text="∞"
+                    android:textSize="29sp"
+                    android:textColor="@color/cuidavida_botao"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:text="Duração"
+                    android:textSize="14sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <EditText
+                    android:id="@+id/campoDuracaoDetalhes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Uso contínuo"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:textColor="@color/cuidavida_titulo"
+                    android:background="@android:color/transparent"
+                    android:padding="2dp"
+                    android:focusable="false"
+                    android:cursorVisible="false"
+                    android:clickable="false"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- TÍTULO HORÁRIOS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:text="◷"
+                android:textSize="29sp"
+                android:textColor="@color/cuidavida_botao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="  Horários do medicamento"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/cuidavida_titulo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"/>
+
+        </LinearLayout>
+
+        <!-- CARTÃO DE HORÁRIOS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="17dp"
+            android:background="@color/cuidavida_branco_puro">
+
+            <TextView
+                android:id="@+id/textoAvisoDoses"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Confira os horários programados."
+                android:textSize="16sp"
+                android:textColor="@color/cuidavida_titulo"
+                android:background="@color/cuidavida_rosa_fundo"
+                android:padding="15dp"/>
+
+            <LinearLayout
+                android:id="@+id/listaHorariosHoje"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:id="@+id/textoHorarioDetalhes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Horário não informado"
+                android:textSize="15sp"
+                android:textColor="@color/cuidavida_titulo"
+                android:padding="10dp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:id="@+id/textoTipoAgendamentoDetalhes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tipo de agendamento"
+                android:textSize="14sp"
+                android:textColor="@color/cuidavida_texto_secundario"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+        <!-- INFORMAÇÕES ADICIONAIS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="17dp"
+            android:background="@color/cuidavida_branco_puro"
+            android:layout_marginTop="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ⓘ  Informações adicionais"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/cuidavida_titulo"
+                android:layout_marginBottom="15dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- PRESCRITOR -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:text="♙  Prescrito por"
+                        android:textSize="15sp"
+                        android:textColor="@color/cuidavida_texto_secundario"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <EditText
+                        android:id="@+id/campoPrescritoPorDetalhes"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Não informado"
+                        android:textSize="15sp"
+                        android:textColor="@color/cuidavida_titulo"
+                        android:background="@android:color/transparent"
+                        android:padding="3dp"
+                        android:focusable="false"
+                        android:cursorVisible="false"
+                        android:clickable="false"/>
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="65dp"
+                    android:background="@color/cuidavida_rosa_borda"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"/>
+
+                <!-- TÉRMINO -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:text="▣  Término do tratamento"
+                        android:textSize="14sp"
+                        android:textColor="@color/cuidavida_texto_secundario"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <EditText
+                        android:id="@+id/campoDataTerminoDetalhes"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Não informada"
+                        android:textSize="15sp"
+                        android:textColor="@color/cuidavida_titulo"
+                        android:background="@android:color/transparent"
+                        android:padding="3dp"
+                        android:focusable="false"
+                        android:cursorVisible="false"
+                        android:clickable="false"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- OBSERVAÇÕES -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="17dp"
+            android:background="@color/cuidavida_branco_puro"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="▤  Observações"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/cuidavida_titulo"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/textoObservacoesDetalhes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="65dp"
+                android:gravity="top"
+                android:hint="Nenhuma observação cadastrada."
+                android:textSize="15sp"
+                android:textColor="@color/cuidavida_titulo"
+                android:textColorHint="@color/cuidavida_texto_hint"
+                android:background="@android:color/transparent"
+                android:padding="5dp"
+                android:focusable="false"
+                android:cursorVisible="false"
+                android:clickable="false"/>
+
+        </LinearLayout>
+
+        <!-- HISTÓRICO DE DOSES -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="17dp"
+            android:background="@color/cuidavida_branco_puro"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="▥  Histórico de doses"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/cuidavida_titulo"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/textoHistoricoDoses"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="O histórico de doses será exibido aqui."
+                android:textSize="15sp"
+                android:textColor="@color/cuidavida_texto_secundario"/>
+
+        </LinearLayout>
+
+        <!-- BOTÃO MARCAR COMO TOMADO -->
+        <Button
+            android:id="@+id/botaoMarcarTomado"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:text="✓  Marcar dose como tomada"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/cuidavida_botao"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

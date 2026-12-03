@@ -3,6 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <application
+        android:name=".CuidaVidaApp"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -41,6 +42,46 @@
         <!-- Tela de Adicionar Medicamento -->
         <activity
             android:name=".AdicionarMedicamentoActivity"
+            android:exported="false" />
+
+        <!-- Tela de Detalhes do Medicamento -->
+        <activity
+            android:name=".MedicamentoDetalhesActivity"
+            android:exported="false" />
+
+        <!-- Tela de Editar Perfil -->
+        <activity
+            android:name=".EditarPerfilActivity"
+            android:exported="false" />
+
+        <!-- Tela de Contatos -->
+        <activity
+            android:name=".ContatosActivity"
+            android:exported="false" />
+
+        <!-- Tela de Adicionar Contato -->
+        <activity
+            android:name=".AdicionarContatoActivity"
+            android:exported="false" />
+
+        <!-- Tela de Consultas -->
+        <activity
+            android:name=".ConsultasActivity"
+            android:exported="false" />
+
+        <!-- Tela de Adicionar Consulta -->
+        <activity
+            android:name=".AdicionarConsultaActivity"
+            android:exported="false" />
+
+        <!-- Tela de Detalhes da Consulta -->
+        <activity
+            android:name=".DetalhesConsultaActivity"
+            android:exported="false" />
+
+        <!-- Tela de Detalhes do Contato -->
+        <activity
+            android:name=".DetalhesContatoActivity"
             android:exported="false" />
 
         <!-- Tela inicial de Boas-vindas -->

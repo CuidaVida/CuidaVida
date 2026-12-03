@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/cuidavida_fundo">
+
+    <!-- Conteúdo principal -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Cabeçalho -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="25dp">
+
+                <Button
+                    android:id="@+id/botaoVoltarContatos"
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:text="‹"
+                    android:textSize="36sp"
+                    android:textColor="@color/cuidavida_botao"
+                    android:background="@android:color/transparent"
+                    android:minWidth="0dp"
+                    android:padding="0dp"
+                    android:contentDescription="Voltar"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Contatos importantes"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_titulo"
+                    android:layout_marginStart="15dp"/>
+
+            </LinearLayout>
+
+            <!-- Card informativo -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="20dp"
+                android:background="@color/white"
+                android:layout_marginBottom="25dp">
+
+                <TextView
+                    android:layout_width="75dp"
+                    android:layout_height="75dp"
+                    android:text="♡"
+                    android:textSize="45sp"
+                    android:textColor="@color/cuidavida_rosa_destaque"
+                    android:gravity="center"
+                    android:background="@color/cuidavida_rosa_fundo"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="15dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Meus contatos"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/cuidavida_titulo_card"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Mantenha seus familiares, cuidadores e contatos importantes sempre acessíveis."
+                        android:textSize="16sp"
+                        android:textColor="@color/cuidavida_texto_secundario"
+                        android:layout_marginTop="8dp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Botão adicionar -->
+            <Button
+                android:id="@+id/botaoAdicionarContato"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="+  Adicionar contato"
+                android:textSize="18sp"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/cuidavida_botao"/>
+
+            <!-- Título da lista -->
+            <TextView
+                android:id="@+id/tituloListaContatos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Seus contatos"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/cuidavida_titulo"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Estado inicial vazio -->
+            <TextView
+                android:id="@+id/textoListaVaziaContatos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Você ainda não cadastrou contatos."
+                android:textSize="16sp"
+                android:textColor="@color/cuidavida_texto_secundario"
+                android:gravity="center"
+                android:padding="25dp"
+                android:visibility="gone"/>
+
+            <!-- Lista dinâmica de contatos -->
+            <LinearLayout
+                android:id="@+id/listaContatos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Rodapé de navegação -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@color/white"
+        android:paddingHorizontal="4dp">
+
+        <!-- Início -->
+        <Button
+            android:id="@+id/botaoNavInicioContatos"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="⌂&#10;Início"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
+            android:minWidth="0dp"
+            android:padding="2dp"/>
+
+        <!-- Saúde -->
+        <Button
+            android:id="@+id/botaoNavSaudeContatos"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="♡&#10;Saúde"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
+            android:minWidth="0dp"
+            android:padding="2dp"
+            android:enabled="false"/>
+
+        <!-- Adicionar -->
+        <Button
+            android:id="@+id/botaoNavAdicionarContatos"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="+"
+            android:textSize="32sp"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/cuidavida_botao"
+            android:minWidth="0dp"
+            android:padding="0dp"
+            android:enabled="false"/>
+
+        <!-- Histórico -->
+        <Button
+            android:id="@+id/botaoNavHistoricoContatos"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="▤&#10;Histórico"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
+            android:minWidth="0dp"
+            android:padding="2dp"
+            android:enabled="false"/>
+
+        <!-- Perfil -->
+        <Button
+            android:id="@+id/botaoNavPerfilContatos"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="♙&#10;Perfil"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:textColor="@color/cuidavida_nav_inativo"
+            android:backgroundTint="@color/white"
+            android:minWidth="0dp"
+            android:padding="2dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

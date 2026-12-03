@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
+    <!-- Cores específicas da tela de medicamentos -->
+    <color name="cuidavida_botao">#FF4568</color>
+    <color name="cuidavida_titulo">#20212A</color>
+    <color name="cuidavida_titulo_card">#C93655</color>
+    <color name="cuidavida_nav_inativo">#888888</color>
+
+    <!-- Cores adicionais do formulário de medicamentos -->
+    <color name="cuidavida_branco_quente">#FFFFFB</color>
+    <color name="cuidavida_branco_puro">#FFFFFF</color>
+    <color name="cuidavida_preto">#171717</color>
+    <color name="cuidavida_texto_formulario">#222222</color>
+    <color name="cuidavida_hint">#777777</color>
+    <color name="cuidavida_radio_texto">#333333</color>
+
+    <!-- Cores básicas -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
@@ -12,5 +27,21 @@
     <color name="cuidavida_fundo">#FFF5F2</color>
     <color name="cuidavida_texto">#29232B</color>
     <color name="cuidavida_secundaria">#A83248</color>
+
+    <!-- Tons de rosa -->
+    <color name="cuidavida_rosa_claro">#FFE1E5</color>
+    <color name="cuidavida_rosa_fundo">#FFE5E9</color>
+    <color name="cuidavida_rosa_apoio">#FFE8EC</color>
+    <color name="cuidavida_rosa_borda">#FFD0DA</color>
+    <color name="cuidavida_rosa_destaque">#D9365B</color>
+
+    <!-- Textos -->
+    <color name="cuidavida_texto_secundario">#777780</color>
+    <color name="cuidavida_texto_apoio">#646873</color>
+    <color name="cuidavida_texto_hint">#999999</color>
+
+    <!-- Estados -->
+    <color name="cuidavida_sucesso">#14784B</color>
+    <color name="cuidavida_inativo">#808080</color>
 
 </resources>

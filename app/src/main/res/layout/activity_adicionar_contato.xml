@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/cuidavida_fundo">
+
+    <!-- Área rolável -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Cabeçalho -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingBottom="20dp">
+
+                <Button
+                    android:id="@+id/botaoVoltarContato"
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:text="‹"
+                    android:textSize="36sp"
+                    android:textColor="@color/cuidavida_botao"
+                    android:background="@android:color/transparent"
+                    android:minWidth="0dp"
+                    android:padding="0dp"
+                    android:contentDescription="Voltar"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Formulário de contato"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_preto"
+                    android:layout_marginStart="12dp"/>
+
+            </LinearLayout>
+
+            <!-- Card informativo -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@color/cuidavida_branco_quente"
+                android:padding="18dp"
+                android:layout_marginBottom="18dp">
+
+                <TextView
+                    android:layout_width="90dp"
+                    android:layout_height="90dp"
+                    android:gravity="center"
+                    android:text="♡"
+                    android:textSize="52sp"
+                    android:textColor="@color/cuidavida_rosa_destaque"
+                    android:background="@color/cuidavida_rosa_claro"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Novo contato"
+                        android:textColor="@color/cuidavida_rosa_destaque"
+                        android:textSize="22sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cadastre pessoas importantes para manter seus contatos sempre acessíveis."
+                        android:textColor="@color/cuidavida_texto_apoio"
+                        android:textSize="16sp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Formulário -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@color/cuidavida_branco_quente"
+                android:padding="18dp">
+
+                <!-- Nome completo -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nome completo *"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_preto"/>
+
+                <EditText
+                    android:id="@+id/campoNomeContato"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="Digite o nome completo"
+                    android:inputType="textPersonName"
+                    android:textColor="@color/cuidavida_texto_formulario"
+                    android:textColorHint="@color/cuidavida_hint"
+                    android:backgroundTint="@color/cuidavida_botao"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="18dp"/>
+
+                <!-- Parentesco -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Parentesco"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_preto"/>
+
+                <EditText
+                    android:id="@+id/campoParentescoContato"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="Ex.: filha, filho, sobrinho"
+                    android:inputType="textCapWords"
+                    android:textColor="@color/cuidavida_texto_formulario"
+                    android:textColorHint="@color/cuidavida_hint"
+                    android:backgroundTint="@color/cuidavida_botao"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="18dp"/>
+
+                <!-- Telefone -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Telefone *"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_preto"/>
+
+                <EditText
+                    android:id="@+id/campoTelefoneContato"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="(00) 00000-0000"
+                    android:inputType="phone"
+                    android:textColor="@color/cuidavida_texto_formulario"
+                    android:textColorHint="@color/cuidavida_hint"
+                    android:backgroundTint="@color/cuidavida_botao"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="18dp"/>
+
+                <!-- Tipo de contato -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tipo de contato *"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_preto"/>
+
+                <EditText
+                    android:id="@+id/campoTipoContato"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="Ex.: familiar, cuidador, emergência"
+                    android:inputType="textCapSentences"
+                    android:textColor="@color/cuidavida_texto_formulario"
+                    android:textColorHint="@color/cuidavida_hint"
+                    android:backgroundTint="@color/cuidavida_botao"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Botões fixos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Salvar contato -->
+        <Button
+            android:id="@+id/botaoSalvarContato"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="✓  Salvar contato"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/cuidavida_botao"/>
+
+        <!-- Cancelar -->
+        <Button
+            android:id="@+id/botaoCancelarContato"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Cancelar"
+            android:textSize="20sp"
+            android:textColor="@color/cuidavida_botao"
+            android:backgroundTint="@color/cuidavida_fundo"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -4,19 +4,19 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFF5F2"
+    android:background="@color/cuidavida_fundo"
     android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="22dp">
+        android:padding="18dp">
 
-        <!-- Cabeçalho -->
+        <!-- CABEÇALHO -->
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="70dp"
+            android:layout_height="65dp"
             android:orientation="horizontal"
             android:gravity="center_vertical">
 
@@ -26,8 +26,8 @@
                 android:layout_height="48dp"
                 android:text="‹"
                 android:textSize="36sp"
-                android:textColor="#FF4568"
-                android:backgroundTint="#FFF5F2"
+                android:textColor="@color/cuidavida_titulo"
+                android:background="@android:color/transparent"
                 android:minWidth="0dp"
                 android:padding="0dp"/>
 
@@ -36,9 +36,9 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="Meu Perfil"
-                android:textSize="30sp"
+                android:textSize="28sp"
                 android:textStyle="bold"
-                android:textColor="#202833"
+                android:textColor="@color/cuidavida_titulo"
                 android:gravity="center"/>
 
             <View
@@ -47,246 +47,129 @@
 
         </LinearLayout>
 
-        <!-- Avatar -->
+        <!-- FOTO E DADOS DO USUÁRIO -->
         <LinearLayout
-            android:layout_width="220dp"
-            android:layout_height="220dp"
-            android:layout_gravity="center"
-            android:layout_marginTop="24dp"
-            android:layout_marginBottom="18dp"
-            android:gravity="center"
-            android:orientation="vertical"
-            android:background="@drawable/fundo_avatar_perfil">
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="30dp">
 
-            <Button
-                android:id="@+id/botaoFotoPerfil"
-                android:layout_width="110dp"
-                android:layout_height="110dp"
-                android:text="📷"
-                android:textSize="38sp"
-                android:textColor="#FF647B"
-                android:backgroundTint="#FFFFFF"
-                android:minWidth="0dp"
-                android:padding="0dp"/>
+            <FrameLayout
+                android:layout_width="120dp"
+                android:layout_height="120dp">
 
-            <View
-                android:layout_width="170dp"
-                android:layout_height="75dp"
-                android:layout_marginTop="10dp"
-                android:background="@drawable/fundo_silhueta_perfil"/>
+                <ImageView
+                    android:id="@+id/imagemFotoPerfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@android:drawable/ic_menu_myplaces"
+                    android:scaleType="centerInside"
+                    android:padding="20dp"
+                    android:background="@drawable/fundo_avatar_perfil"
+                    android:contentDescription="Foto de perfil do usuário"/>
+
+            </FrameLayout>
+
+            <!-- NOME, E-MAIL E EDIÇÃO -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="15dp">
+
+                <TextView
+                    android:id="@+id/textoNomePerfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Meu nome"
+                    android:textSize="23sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_titulo"
+                    android:maxLines="2"/>
+
+                <TextView
+                    android:id="@+id/textoEmailPerfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="meu@email.com"
+                    android:textSize="14sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_marginTop="5dp"
+                    android:maxLines="2"/>
+
+                <Button
+                    android:id="@+id/botaoEditarPerfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:text="✎  Editar perfil"
+                    android:textSize="14sp"
+                    android:textColor="@color/cuidavida_titulo"
+                    android:backgroundTint="@color/white"
+                    android:layout_marginTop="12dp"
+                    android:minWidth="0dp"
+                    android:padding="4dp"/>
+
+            </LinearLayout>
 
         </LinearLayout>
 
-        <!-- Nome -->
+        <!-- TÍTULO DAS OPÇÕES -->
         <TextView
-            android:id="@+id/textoNomePerfil"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Meu nome"
-            android:textSize="30sp"
-            android:textStyle="bold"
-            android:textColor="#202833"
-            android:gravity="center"/>
-
-        <!-- E-mail -->
-        <TextView
-            android:id="@+id/textoEmailPerfil"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="meu@email.com"
+            android:text="Minha conta"
             android:textSize="20sp"
-            android:textColor="#77818D"
-            android:gravity="center"
-            android:layout_marginTop="4dp"
-            android:layout_marginBottom="35dp"/>
+            android:textStyle="bold"
+            android:textColor="@color/cuidavida_titulo"
+            android:layout_marginBottom="14dp"/>
 
-        <!-- Meus dados -->
+        <!-- MEUS DADOS -->
         <LinearLayout
             android:id="@+id/opcaoMeusDados"
             android:layout_width="match_parent"
-            android:layout_height="95dp"
+            android:layout_height="wrap_content"
+            android:minHeight="88dp"
             android:orientation="horizontal"
             android:gravity="center_vertical"
-            android:paddingHorizontal="22dp"
+            android:paddingHorizontal="15dp"
+            android:paddingVertical="12dp"
             android:background="@drawable/fundo_opcao_perfil"
             android:layout_marginBottom="12dp">
 
-            <TextView
-                android:layout_width="55dp"
-                android:layout_height="wrap_content"
-                android:text="♙"
-                android:textSize="34sp"
-                android:textColor="#FF4568"
-                android:gravity="center"/>
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginStart="20dp"
-                android:text="Meus dados"
-                android:textSize="22sp"
-                android:textColor="#293440"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="›"
-                android:textSize="38sp"
-                android:textColor="#78838E"/>
-
-        </LinearLayout>
-
-        <!-- Segurança -->
-        <LinearLayout
-            android:id="@+id/opcaoSeguranca"
-            android:layout_width="match_parent"
-            android:layout_height="95dp"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:paddingHorizontal="22dp"
-            android:background="@drawable/fundo_opcao_perfil"
-            android:layout_marginBottom="12dp">
-
-            <TextView
-                android:layout_width="55dp"
-                android:layout_height="wrap_content"
-                android:text="♙"
-                android:textSize="30sp"
-                android:textColor="#596675"
-                android:gravity="center"/>
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginStart="20dp"
-                android:text="Segurança e senha"
-                android:textSize="22sp"
-                android:textColor="#293440"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="›"
-                android:textSize="38sp"
-                android:textColor="#78838E"/>
-
-        </LinearLayout>
-
-        <!-- Notificações -->
-        <LinearLayout
-            android:id="@+id/opcaoNotificacoes"
-            android:layout_width="match_parent"
-            android:layout_height="95dp"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:paddingHorizontal="22dp"
-            android:background="@drawable/fundo_opcao_perfil"
-            android:layout_marginBottom="12dp">
-
-            <TextView
-                android:layout_width="55dp"
-                android:layout_height="wrap_content"
-                android:text="♧"
-                android:textSize="32sp"
-                android:textColor="#596675"
-                android:gravity="center"/>
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginStart="20dp"
-                android:text="Notificações"
-                android:textSize="22sp"
-                android:textColor="#293440"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="›"
-                android:textSize="38sp"
-                android:textColor="#78838E"/>
-
-        </LinearLayout>
-
-        <!-- Acessibilidade -->
-        <LinearLayout
-            android:id="@+id/opcaoAcessibilidade"
-            android:layout_width="match_parent"
-            android:layout_height="95dp"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:paddingHorizontal="22dp"
-            android:background="@drawable/fundo_opcao_perfil"
-            android:layout_marginBottom="12dp">
-
-            <TextView
-                android:layout_width="55dp"
-                android:layout_height="wrap_content"
-                android:text="♿"
-                android:textSize="30sp"
-                android:gravity="center"/>
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginStart="20dp"
-                android:text="Acessibilidade"
-                android:textSize="22sp"
-                android:textColor="#293440"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="›"
-                android:textSize="38sp"
-                android:textColor="#78838E"/>
-
-        </LinearLayout>
-
-        <!-- Modo de uso -->
-        <LinearLayout
-            android:id="@+id/opcaoModoUso"
-            android:layout_width="match_parent"
-            android:layout_height="110dp"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:paddingHorizontal="22dp"
-            android:background="@drawable/fundo_opcao_perfil"
-            android:layout_marginBottom="12dp">
-
-            <TextView
-                android:layout_width="55dp"
-                android:layout_height="wrap_content"
-                android:text="▦"
-                android:textSize="32sp"
-                android:textColor="#596675"
-                android:gravity="center"/>
+            <ImageView
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:src="@drawable/ic_perfil_dados"
+                android:background="@drawable/fundo_icone_perfil"
+                android:padding="15dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Meus dados"/>
 
             <LinearLayout
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:layout_marginStart="20dp">
+                android:layout_marginStart="14dp">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Modo de uso"
-                    android:textSize="22sp"
-                    android:textColor="#293440"/>
+                    android:text="Meus dados"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_titulo"/>
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Cuidar de mim e de alguém"
-                    android:textSize="17sp"
-                    android:textColor="#78838E"
-                    android:layout_marginTop="5dp"/>
+                    android:text="Informações pessoais, contato e nascimento"
+                    android:textSize="13sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_marginTop="3dp"/>
 
             </LinearLayout>
 
@@ -294,39 +177,261 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="›"
-                android:textSize="38sp"
-                android:textColor="#78838E"/>
+                android:textSize="32sp"
+                android:textColor="@color/cuidavida_texto_secundario"/>
 
         </LinearLayout>
 
-        <!-- Sair -->
+        <!-- SEGURANÇA E SENHA -->
         <LinearLayout
-            android:id="@+id/opcaoSair"
+            android:id="@+id/opcaoSeguranca"
             android:layout_width="match_parent"
-            android:layout_height="95dp"
+            android:layout_height="wrap_content"
+            android:minHeight="88dp"
             android:orientation="horizontal"
             android:gravity="center_vertical"
-            android:paddingHorizontal="22dp"
+            android:paddingHorizontal="15dp"
+            android:paddingVertical="12dp"
             android:background="@drawable/fundo_opcao_perfil"
-            android:layout_marginBottom="20dp">
+            android:layout_marginBottom="12dp">
 
-            <TextView
-                android:layout_width="55dp"
-                android:layout_height="wrap_content"
-                android:text="⇥"
-                android:textSize="36sp"
-                android:textColor="#FF4568"
-                android:gravity="center"/>
+            <ImageView
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:src="@drawable/ic_perfil_seguranca"
+                android:background="@drawable/fundo_icone_perfil"
+                android:padding="15dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Segurança e senha"/>
 
-            <TextView
+            <LinearLayout
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:layout_marginStart="20dp"
+                android:orientation="vertical"
+                android:layout_marginStart="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Segurança e senha"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_titulo"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Altere sua senha e proteja sua conta"
+                    android:textSize="13sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_marginTop="3dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="32sp"
+                android:textColor="@color/cuidavida_texto_secundario"/>
+
+        </LinearLayout>
+
+        <!-- NOTIFICAÇÕES -->
+        <LinearLayout
+            android:id="@+id/opcaoNotificacoes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="88dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="15dp"
+            android:paddingVertical="12dp"
+            android:background="@drawable/fundo_opcao_perfil"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:src="@drawable/ic_perfil_notificacoes"
+                android:background="@drawable/fundo_icone_perfil"
+                android:padding="15dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Notificações"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Notificações"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_titulo"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Escolha o que deseja receber"
+                    android:textSize="13sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_marginTop="3dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="32sp"
+                android:textColor="@color/cuidavida_texto_secundario"/>
+
+        </LinearLayout>
+
+        <!-- ACESSIBILIDADE -->
+        <LinearLayout
+            android:id="@+id/opcaoAcessibilidade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="88dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="15dp"
+            android:paddingVertical="12dp"
+            android:background="@drawable/fundo_opcao_perfil"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:src="@drawable/ic_perfil_acessibilidade"
+                android:background="@drawable/fundo_icone_perfil"
+                android:padding="15dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Acessibilidade"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Acessibilidade"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_titulo"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ajustes de visualização e acessos"
+                    android:textSize="13sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_marginTop="3dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="32sp"
+                android:textColor="@color/cuidavida_texto_secundario"/>
+
+        </LinearLayout>
+
+        <!-- MODO DE USO -->
+        <LinearLayout
+            android:id="@+id/opcaoModoUso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="88dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="15dp"
+            android:paddingVertical="12dp"
+            android:background="@drawable/fundo_opcao_perfil"
+            android:layout_marginBottom="25dp">
+
+            <ImageView
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:src="@drawable/ic_perfil_modo_uso"
+                android:background="@drawable/fundo_icone_perfil"
+                android:padding="15dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Modo de uso"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Modo de uso"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cuidavida_titulo"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Cuidar de mim e de alguém"
+                    android:textSize="13sp"
+                    android:textColor="@color/cuidavida_texto_secundario"
+                    android:layout_marginTop="3dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="32sp"
+                android:textColor="@color/cuidavida_texto_secundario"/>
+
+        </LinearLayout>
+
+        <!-- SAIR DA CONTA -->
+        <LinearLayout
+            android:id="@+id/opcaoSair"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="@drawable/fundo_opcao_perfil"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⇥"
+                android:textSize="30sp"
+                android:textColor="@color/cuidavida_botao"
+                android:layout_marginEnd="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 android:text="Sair da conta"
-                android:textSize="22sp"
+                android:textSize="19sp"
                 android:textStyle="bold"
-                android:textColor="#FF4568"/>
+                android:textColor="@color/cuidavida_titulo_card"/>
 
         </LinearLayout>
 

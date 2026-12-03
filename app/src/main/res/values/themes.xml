@@ -13,6 +13,10 @@
         <!-- Cor de destaque -->
         <item name="colorTertiary">@color/cuidavida_secundaria</item>
 
+        <!-- Barra de status -->
+        <item name="android:statusBarColor">@color/cuidavida_fundo</item>
+        <item name="android:windowLightStatusBar">true</item>
+
     </style>
 
     <style name="Theme.CuidaVida"

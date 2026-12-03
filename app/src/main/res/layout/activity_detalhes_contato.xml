@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cuidavida_fundo"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/botaoVoltarDetalhesContato"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:text="‹"
+            android:textSize="36sp"
+            android:textColor="@color/cuidavida_botao"
+            android:background="@android:color/transparent"
+            android:minWidth="0dp"
+            android:contentDescription="Voltar"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detalhes do contato"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/cuidavida_titulo"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="25dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@color/white">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nome completo"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/detalheNomeContato"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:textColor="@color/cuidavida_titulo"
+                android:layout_marginBottom="18dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Parentesco"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/detalheParentescoContato"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:layout_marginBottom="18dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Telefone"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/detalheTelefoneContato"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:layout_marginBottom="18dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tipo de contato"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/detalheTipoContato"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/botaoEditarDetalhesContato"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Editar contato"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/cuidavida_botao"
+            android:layout_marginTop="25dp"/>
+
+        <Button
+            android:id="@+id/botaoExcluirDetalhesContato"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Excluir contato"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:backgroundTint="#B3261E"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+</ScrollView>

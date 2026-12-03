@@ -31,6 +31,9 @@ public class PerfilActivity extends AppCompatActivity {
         TextView textoNome = findViewById(R.id.textoNomePerfil);
         TextView textoEmail = findViewById(R.id.textoEmailPerfil);
 
+        Button botaoEditarPerfil =
+                findViewById(R.id.botaoEditarPerfil);
+
         LinearLayout opcaoMeusDados =
                 findViewById(R.id.opcaoMeusDados);
 
@@ -48,9 +51,6 @@ public class PerfilActivity extends AppCompatActivity {
 
         LinearLayout opcaoSair =
                 findViewById(R.id.opcaoSair);
-
-        Button botaoFotoPerfil =
-                findViewById(R.id.botaoFotoPerfil);
 
         // Obtém o usuário atualmente conectado
         FirebaseUser usuario = firebaseAuth.getCurrentUser();
@@ -85,14 +85,6 @@ public class PerfilActivity extends AppCompatActivity {
 
         // Botão voltar
         botaoVoltar.setOnClickListener(v -> finish());
-
-        // Foto de perfil
-        botaoFotoPerfil.setOnClickListener(v -> {
-
-            Toast.makeText(this,
-                    "Em breve você poderá adicionar sua foto!",
-                    Toast.LENGTH_SHORT).show();
-        });
 
         // Meus dados
         opcaoMeusDados.setOnClickListener(v -> {
@@ -136,6 +128,17 @@ public class PerfilActivity extends AppCompatActivity {
 
         // Sair da conta
         opcaoSair.setOnClickListener(v -> confirmarSaida());
+
+        // Editar perfil
+        botaoEditarPerfil.setOnClickListener(v -> {
+
+            Intent intent = new Intent(
+                    PerfilActivity.this,
+                    EditarPerfilActivity.class
+            );
+
+            startActivity(intent);
+        });
     }
 
     private void confirmarSaida() {
